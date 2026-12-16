@@ -99,7 +99,7 @@ const Footer = () => (
           </Link>
 
           <address className="mt-2.5 mb-7.5 leading-[1.7] not-italic">
-            Ozoagu Plaza, Aroma Junction (Enugu-Onitsha Expressway), <br />
+            No 1 Ozoagu Plaza, Aroma Junction, Awka South <br />
             Awka, Anambra State, Nigeria
             <br />
             {/* Reserved for official contact email */}
